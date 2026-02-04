@@ -1,0 +1,5 @@
+# OCR Tool - Output Directory
+# ===========================
+# Generated files will be saved here:
+# - extracted_*.xlsx (Excel output)
+# - *_ocr.txt (raw OCR text)

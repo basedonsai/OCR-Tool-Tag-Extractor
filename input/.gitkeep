@@ -1,0 +1,4 @@
+# OCR Tool - Input Directory
+# ==========================
+# Place your PDF and image files here for OCR processing.
+# Supported formats: .pdf, .jpg, .jpeg, .png, .tif, .tiff, .bmp

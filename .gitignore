@@ -1,0 +1,62 @@
+# ============================================================================
+# OCR Tool .gitignore
+# ============================================================================
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.venv*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OCR output files (user-generated content)
+output/
+*.xlsx
+*.xls
+*_ocr.txt
+
+# Input files (user-provided documents)
+# Uncomment if you want to track input files:
+# input/
+# *.pdf
+# *.jpg
+# *.jpeg
+# *.png
+# *.tif
+# *.tiff
+
+# Windows temporary files
+$RECYCLE.BIN/
+System Volume Information/
+*.lnk
+
+# Logs
+*.log
+
+# Custom user configs (optional - include if you want to track)
+# user_config.xml
+
+# Backup files
+*.bak
+*.backup
+*~
